@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - run: spheretrack geometry --dead-fraction 0.01
+      - run: spheretrack simulate examples/run_simultaneous.toml -n 20
+      - run: spheretrack simulate examples/run_cosmics_only.toml -n 50
+      - run: spheretrack reconstruct examples/run_default.toml -n 10

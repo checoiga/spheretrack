@@ -1,0 +1,59 @@
+# The default detector written out in full. All dimensions are invented.
+# cm and tesla; z along the beam, y up. Every detector is a sphere around the collision point.
+
+[beam_pipe]
+radius = 1.0
+x_over_x0 = 0.0025
+clearance = 0.3
+
+[[silicon]]
+radius = 4.0
+n_theta = 64
+n_phi = 64
+
+[[silicon]]
+radius = 7.0
+n_theta = 110
+n_phi = 110
+
+[[silicon]]
+radius = 11.0
+n_theta = 172
+n_phi = 172
+
+[[silicon]]
+radius = 16.0
+n_theta = 250
+n_phi = 250
+
+[[silicon]]
+radius = 23.0
+n_theta = 360
+n_phi = 360
+
+[tpc]
+r_inner = 30.0
+r_outer = 100.0
+n_rows = 32
+n_theta = 270
+n_phi = 135
+
+[calorimeter]
+r_inner = 110.0
+depth = 25.0
+n_theta = 40
+n_phi = 64
+
+# ideal toroidal field around the beam: B = b_ref_t * r_ref / rho
+[toroid]
+b_ref_t = 1.0
+r_ref = 20.0
+r_min = 2.0
+r_max = 200.0
+
+[cosmic_cap]
+y = 250.0
+half_x = 200.0
+half_z = 200.0
+n_x = 8
+n_z = 8

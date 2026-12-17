@@ -1,0 +1,8 @@
+# The default run with 3 % of the channels switched off (TPC readout cards fail whole).
+
+[run]
+dead_fraction = 0.03
+dead_seed = 11
+
+[cosmics]
+mean_per_crossing = 0.05

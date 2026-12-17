@@ -1,0 +1,8 @@
+# Proton-proton crossings at 40 TeV with, on average, two extra simultaneous
+# collisions besides the main one. All parameters are illustrative.
+
+[generator]
+sqrt_s_gev = 40000.0
+mean_multiplicity = 55.0
+extra_collisions_mean = 2.0
+vertex_sigma_z = 1.0

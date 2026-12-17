@@ -1,0 +1,11 @@
+# Cosmic-only run: no collisions, eight cosmics per crossing on average (most miss the small detector),
+# triggered by the cosmic cap. Clean through-going tracks for checking the tracker.
+
+[run]
+collisions = false
+
+[cosmics]
+mean_per_crossing = 8.0
+
+[simulation]
+trigger = "cap"

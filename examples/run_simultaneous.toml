@@ -1,0 +1,8 @@
+# Three simultaneous collisions per crossing on average (the main one plus two),
+# each at its own vertex along the beam.
+
+[generator]
+extra_collisions_mean = 2.0
+
+[cosmics]
+mean_per_crossing = 0.05

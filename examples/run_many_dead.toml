@@ -1,0 +1,8 @@
+# The default run with 20 % of the channels switched off, to see the efficiency fall.
+
+[run]
+dead_fraction = 0.20
+dead_seed = 11
+
+[cosmics]
+mean_per_crossing = 0.05

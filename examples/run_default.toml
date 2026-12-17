@@ -1,0 +1,11 @@
+# One collision per crossing, a few cosmics, every channel alive.
+
+[generator]
+sqrt_s_gev = 40000.0
+mean_multiplicity = 55.0
+
+[cosmics]
+mean_per_crossing = 0.05
+
+[simulation]
+trigger = "tracker"
